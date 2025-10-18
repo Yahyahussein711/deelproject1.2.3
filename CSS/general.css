@@ -1,0 +1,129 @@
+:root {
+  --primarycolor: #a4855b;
+  --secondarycolor: #1e1206;
+}
+
+body {
+  background-color: var(--primarycolor);
+  color: var(--secondarycolor);
+  padding: 0;
+  font-family: serif;
+}
+a {
+  color: var(--secondarycolor);
+  text-decoration: none;
+  font-weight: 700;
+}
+a:hover {
+  text-decoration: underline;
+}
+.nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 2rem;
+}
+.Home,
+.Shop,
+.Contact {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--primarycolor);
+  box-shadow: 0 0 0;
+  box-sizing: 10px;
+}
+.Home {
+  grid-column: 1;
+  grid-row: 1;
+}
+.Shop {
+  grid-column: 2;
+  grid-row: 1;
+}
+.Contact {
+  grid-column: 3;
+  grid-row: 1;
+}
+.logo {
+  grid-column: 2;
+  grid-row: 2;
+}
+.logo img {
+  width: 150px;
+  max-width: 40vw;
+  display: block;
+  margin: 6px auto 0;
+  box-shadow: none;
+}
+p {
+  margin: 0 12px;
+}
+h1 {
+  padding: 10px 16px;
+  text-align: center;
+  font-size: 1.25rem;
+  margin: 8px 0 0;
+}
+h2 {
+  padding: 14px 16px 6px;
+  text-align: center;
+  font-weight: 700;
+}
+img {
+  display: block;
+  width: 150px;
+  height: auto;
+  margin-left: 20px;
+  box-shadow: 0 6px 22px;
+  border-radius: 12px;
+}
+.productencontainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 150px 150px 150px;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 8px auto 64px;
+  align-items: start;
+}
+footer {
+  background-color: var(--primarycolor);
+  color: var(--secondarycolor);
+  text-align: center;
+  padding: 40px 20px;
+  font-family: "Playfair Display", serif;
+  border-top: 1px solid var(--secondarycolor);
+}
+footer .quote {
+  font-style: italic;
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+footer .slogan {
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+footer .socials {
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+footer a {
+  color: var(--secondarycolor);
+  text-decoration: none;
+  font-weight: 600;
+}
+footer a:hover {
+  color: var(--secondarycolor);
+  text-decoration: underline;
+}
+footer .copyright {
+  font-size: 0.8rem;
+  color: var(--secondarycolor);
+  margin-top: 10px;
+}

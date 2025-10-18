@@ -1,0 +1,105 @@
+:root {
+  --primarycolor: #a4855b;
+  --secondarycolor: #1e1206;
+}
+
+body {
+  background-color: var(--primarycolor);
+  color: var(--secondarycolor);
+  padding: 0;
+  font-family: serif;
+}
+
+a {
+  color: var(--secondarycolor);
+  text-decoration: none;
+  font-weight: 700;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.Home {
+  grid-column: 1;
+  grid-row: 1;
+}
+.Shop {
+  grid-column: 2;
+  grid-row: 1;
+}
+.Contact {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.Home,
+.Shop,
+.Contact {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--primarycolor);
+}
+
+.logo {
+  grid-column: 2;
+  grid-row: 2;
+}
+.logo img {
+  width: 150px;
+  max-width: 40vw;
+  display: block;
+  margin: 6px auto 0;
+  box-shadow: none;
+}
+h1 {
+  padding: 10px 16px;
+  text-align: left;
+  font-size: 1.25rem;
+  margin: 8px 0 0;
+}
+h2 {
+  padding: 14px 16px 6px;
+  text-align: center;
+  font-weight: 700;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 6px 22px;
+}
+
+.productencontainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+
+  gap: 24px;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+  align-items: start;
+}
+@media (min-width: 500px) {
+  .productencontainer {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto;
+  }
+  .torenafrikaanszwarthout,
+  .toreneuropeesoregon {
+    grid-column: span 2;
+  }
+}
